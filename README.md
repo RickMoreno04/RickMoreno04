@@ -11,7 +11,20 @@
   <a href="https://www.credly.com/badges/966bcbf5-4195-42fe-a777-cb0796df29c4/public_url">AWS credential</a>
 </p>
 
-I’m Rick, a **DevOps engineer** working with AWS and Azure. I build deployment pipelines and set up monitoring so that when something breaks, I can trace it back to the change that caused it.
+I’m Rick Lorin Moreno, a **DevOps Engineer** based in Taguig City, Philippines. I work across AWS and Azure, building CI/CD workflows and maintaining production infrastructure. I’m interested in making delivery more repeatable, strengthening server security, and helping teams understand and manage their cloud costs.
+
+I earned a **Bachelor of Science in Information Technology, Magna Cum Laude**, from the Polytechnic University of the Philippines–Taguig. I’m an **AWS Certified Cloud Practitioner**.
+
+## Experience
+
+At **S.P. Madrid & Associates**, I moved from DevOps Intern to DevOps Engineer. I now help plan and provision cloud resources, maintain production environments on AWS and Azure, and build GitHub Actions CI/CD workflows with development teams. My work also includes AWS cost reporting and identifying and remediating infrastructure security issues.
+
+Earlier, I automated Docker deployments to Amazon EC2 and introduced monitoring, logging, and tracing with Grafana, Prometheus, Loki, and Tempo. I also added security checks to delivery workflows, including SonarQube analysis, dependency and secret scanning, and OWASP testing.
+
+## Selected projects
+
+- **PopQuery** · Cloud hosted a static website with Amazon S3, CloudFront, Route 53, and Vercel, with DNS configuration and automated deployments.
+- **Online Document Request and Management System** · Maintained a student and registrar document system on Hostinger, configured DNS and MySQL, and automated application deployments with GitHub Actions.
 
 ## My deployment workflow
 
