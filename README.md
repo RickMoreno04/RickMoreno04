@@ -19,6 +19,26 @@ I’m Rick, a **DevOps engineer** working with AWS and Azure. I build deployment
 - **Deploy** · I package apps with Docker and automate releases to Amazon ECS.
 - **Observe** · When a metric spikes in Prometheus, I use Grafana to compare Loki logs and Tempo traces.
 
+## DevOps toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,linux,bash,python,git,nginx,grafana,prometheus" alt="AWS, Azure, Docker, Kubernetes, GitHub Actions, Linux, Bash, Python, Git, Nginx, Grafana and Prometheus">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RickMoreno04&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" alt="GitHub profile statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RickMoreno04&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most used programming languages on GitHub">
+</p>
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RickMoreno04/RickMoreno04/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/RickMoreno04/RickMoreno04/output/github-snake.svg" alt="Animated snake following my GitHub contribution graph">
+</picture>
+
+The snake artwork refreshes daily through GitHub Actions. Run the **Update contribution snake** workflow manually to refresh it sooner.
+
 ## Featured project · [Fibrion](https://github.com/RickMoreno04/fibrion)
 
 I built a daily AWS trivia game where you have 15 seconds to name a service. The rarer your answer, the farther you travel from Singapore along a simulated fiber cable.
