@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/devops-still.svg">
+    <img src="./assets/devops.svg" width="100%" alt="Rick Lorin Moreno, DevOps Engineer. A change moves from commit to build, deployment and monitoring.">
+  </picture>
+</p>
 
-<!--
-**RickMoreno04/RickMoreno04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://rick-lorin-moreno-portfolio.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://ph.linkedin.com/in/rick-lorin-moreno">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://www.credly.com/badges/966bcbf5-4195-42fe-a777-cb0796df29c4/public_url">AWS credential</a>
+</p>
 
-Here are some ideas to get you started:
+I’m Rick, a **DevOps engineer** working with AWS and Azure. I build deployment pipelines and set up monitoring so that when something breaks, I can trace it back to the change that caused it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My deployment workflow
+
+- **Test** · I use Gitleaks in pre-commit hooks to catch secrets and GitHub Actions to run tests.
+- **Deploy** · I package apps with Docker and automate releases to Amazon ECS.
+- **Observe** · When a metric spikes in Prometheus, I use Grafana to compare Loki logs and Tempo traces.
+
+## Featured project · [Fibrion](https://github.com/RickMoreno04/fibrion)
+
+I built a daily AWS trivia game where you have 15 seconds to name a service. The rarer your answer, the farther you travel from Singapore along a simulated fiber cable.
+
+The [GitHub Actions workflow](https://github.com/RickMoreno04/fibrion/blob/main/.github/workflows/ci.yml) checks the question bank, builds the app and runs Playwright tests on every push and pull request. The [AWS Amplify guide](https://github.com/RickMoreno04/fibrion/blob/main/docs/deployment.md) walks through packaging the game and keeping preview environments separate from production.

@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="384" viewBox="0 0 1200 384" role="img" aria-labelledby="name description">
+  <title id="name">Rick Lorin Moreno · DevOps Engineer</title>
+  <desc id="description">A commit travels through build, deployment and monitoring. Light pulses along the circuits of a floating server stack.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#10191b"/><stop offset=".6" stop-color="#080f12"/><stop offset="1" stop-color="#071317"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#00f6ac" stop-opacity=".32"/><stop offset="1" stop-color="#00d399" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lid" x2=".9" y2=".6"><stop stop-color="#235552"/><stop offset=".52" stop-color="#143c3d"/><stop offset="1" stop-color="#0e282c"/></linearGradient>
+    <linearGradient id="front"><stop stop-color="#133332"/><stop offset=".1" stop-color="#0e2328"/><stop offset=".94" stop-color="#16373b"/><stop offset="1" stop-color="#255351"/></linearGradient>
+    <linearGradient id="side"><stop stop-color="#07161d"/><stop offset=".85" stop-color="#0c2025"/><stop offset="1" stop-color="#123437"/></linearGradient>
+    <linearGradient id="glass" x2=".6" y2=".9"><stop stop-color="#42ffbd"/><stop offset="1" stop-color="#009871"/></linearGradient>
+    <linearGradient id="shade" x2=".8" y2=".95"><stop stop-color="#0dc28d"/><stop offset="1" stop-color="#005046"/></linearGradient>
+    <linearGradient id="cap" x2=".7" y2="1"><stop stop-color="#d8fff1"/><stop offset=".65" stop-color="#6affcb"/><stop offset="1" stop-color="#26edac"/></linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#81dcc3" opacity=".16"/></pattern>
+    <pattern id="grid" width="128" height="64" patternUnits="userSpaceOnUse"><path d="M0 32 64 0 128 32 64 64Z" stroke="#35dfa9" stroke-opacity=".115" fill="none"/></pattern>
+    <linearGradient id="fade"><stop offset=".51" stop-color="white" stop-opacity="0"/><stop offset=".75" stop-color="white"/></linearGradient>
+    <mask id="right"><rect width="1200" height="384" fill="url(#fade)"/></mask>
+    <clipPath id="edge"><rect width="1200" height="384" rx="24"/></clipPath>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      .signal { stroke:#67ffca; stroke-width:3; stroke-dasharray:15 345; stroke-linecap:round }
+    </style>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="384" fill="url(#bg)"/>
+    <rect width="1200" height="384" fill="url(#dots)" opacity=".55"/>
+    <rect width="1200" height="384" fill="url(#grid)" mask="url(#right)"/>
+    <ellipse cx="957" cy="190" rx="305" ry="285" fill="url(#aura)"/>
+    <!-- Routing traces -->
+    <g fill="none" stroke="#24846e" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M678 83l65 32h53l130 65"/>
+      <path class="signal" d="M678 83l65 32h53l130 65" style="animation-delay:-0.00s" pathLength="280"/>
+      <path d="M704 283l70 -35v-26l139 -70"/>
+      <path class="signal" d="M704 283l70 -35v-26l139 -70" style="animation-delay:-1.51s" pathLength="280"/>
+      <path d="M765 392l53 -26v-26l123 -62"/>
+      <path d="M857 -12v33l68 34v110"/>
+      <path class="signal" d="M857 -12v33l68 34v110" style="animation-delay:-0.53s" pathLength="280"/>
+      <path d="M999 180l116 -58V90l95 -48"/>
+      <path class="signal" d="M999 180l116 -58V90l95 -48" style="animation-delay:-2.04s" pathLength="280"/>
+      <path d="M1023 248l112 56v26l72 36"/>
+      <path d="M1002 219l107 53h50l55 28"/>
+      <path class="signal" d="M1002 219l107 53h50l55 28" style="animation-delay:-1.06s" pathLength="280"/>
+      <path d="M1040 199l72 -36h49l53 -27"/>
+      <path class="signal" d="M1040 199l72 -36h49l53 -27" style="animation-delay:-2.57s" pathLength="280"/>
+      <path d="M939 243l-90 45h-54l-73 37"/>
+      <path d="M980 241l74 37v46l137 68"/>
+      <path class="signal" d="M980 241l74 37v46l137 68" style="animation-delay:-1.59s" pathLength="280"/>
+      <path d="M911 204l-133 -67h-42l-28 -14"/>
+      <path class="signal" d="M911 204l-133 -67h-42l-28 -14" style="animation-delay:-3.10s" pathLength="280"/>
+      <path d="M988 149l68 -34V74l92 -46"/>
+      <circle cx="678" cy="83" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+      <circle cx="704" cy="283" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+      <circle cx="722" cy="325" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+      <circle cx="708" cy="123" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+      <circle cx="1148" cy="28" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+      <circle cx="1112" cy="163" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+      <circle cx="818" cy="340" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+      <circle cx="1054" cy="324" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+      <circle cx="774" cy="248" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+      <circle cx="1159" cy="272" r="4.5" fill="#091c1d" stroke="#57d7ac"/>
+    </g>
+    <g fill="none" stroke="#89fcd6" stroke-width="1.6">
+      <path opacity=".8" d="M785 57h12m-6 -6v12M1132 208h12m-6 -6v12M908 351h12m-6 -6v12"/>
+      <path class="led" d="M1079 41h10m-5 -5v10M741 187h10m-5 -5v10M1010 364h10m-5 -5v10"/>
+    </g>
+    <g transform="translate(951 0)" stroke-linejoin="round">
+      <path d="M-152 262 0 186 152 262 0 338Z" fill="#061515" stroke="#31a789" stroke-width="2"/>
+      <path d="M-154 263 0 340 154 263" fill="none" stroke="#3cffbe" stroke-width="4" filter="url(#blur)"/>
+      <!-- Three rack units -->
+      <g transform="translate(0 238)">
+        <path d="M-125 7 0 69 125 7v24L0 94 -125 31Z" fill="#061d20" stroke="#13e9a1" stroke-width="3"/>
+        <path d="M-126 31 0 94 126 31" stroke="#16ffaf" stroke-width="5" filter="url(#blur)" fill="none"/>
+        <path d="M-132 0 0 66v28l-132 -66Z" fill="url(#front)" stroke="#44877b"/>
+        <path d="M132 0 0 66v28l132 -66Z" fill="url(#side)" stroke="#276356"/>
+        <path d="M-132 0 0 -66 132 0 0 66Z" fill="url(#lid)" stroke="#64bcaa" stroke-width="1.5"/>
+        <g transform="matrix(1 .5 0 1 -117 21)" fill="#64ffbd">
+          <rect x="-5" y="-7" width="36" height="14" rx="4" fill="#09191a"/>
+          <circle r="3"/><circle cx="10" r="3" class="led" style="animation-delay:-0.0s"/><circle cx="20" r="3" fill="#246254"/>
+          <path d="M47 -6v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12" stroke="#07191a" stroke-width="3"/>
+        </g>
+        <g transform="matrix(1 -.5 0 1 16 72)">
+          <rect width="96" height="6" rx="3" fill="#204541"/>
+          <rect class="led" width="36" height="6" rx="3" fill="#42e3a8" style="animation-delay:-0.0s"/>
+        </g>
+      </g>
+      <g transform="translate(0 200)">
+        <path d="M-125 7 0 69 125 7v24L0 94 -125 31Z" fill="#061d20" stroke="#13e9a1" stroke-width="3"/>
+        <path d="M-126 31 0 94 126 31" stroke="#16ffaf" stroke-width="5" filter="url(#blur)" fill="none"/>
+        <path d="M-132 0 0 66v28l-132 -66Z" fill="url(#front)" stroke="#44877b"/>
+        <path d="M132 0 0 66v28l132 -66Z" fill="url(#side)" stroke="#276356"/>
+        <path d="M-132 0 0 -66 132 0 0 66Z" fill="url(#lid)" stroke="#64bcaa" stroke-width="1.5"/>
+        <g transform="matrix(1 .5 0 1 -117 21)" fill="#64ffbd">
+          <rect x="-5" y="-7" width="36" height="14" rx="4" fill="#09191a"/>
+          <circle r="3"/><circle cx="10" r="3" class="led" style="animation-delay:-0.45s"/><circle cx="20" r="3" fill="#246254"/>
+          <path d="M47 -6v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12" stroke="#07191a" stroke-width="3"/>
+        </g>
+        <g transform="matrix(1 -.5 0 1 16 72)">
+          <rect width="96" height="6" rx="3" fill="#204541"/>
+          <rect class="led" width="67" height="6" rx="3" fill="#42e3a8" style="animation-delay:-0.6s"/>
+        </g>
+      </g>
+      <g transform="translate(0 162)">
+        <path d="M-125 7 0 69 125 7v24L0 94 -125 31Z" fill="#061d20" stroke="#13e9a1" stroke-width="3"/>
+        <path d="M-126 31 0 94 126 31" stroke="#16ffaf" stroke-width="5" filter="url(#blur)" fill="none"/>
+        <path d="M-132 0 0 66v28l-132 -66Z" fill="url(#front)" stroke="#44877b"/>
+        <path d="M132 0 0 66v28l132 -66Z" fill="url(#side)" stroke="#276356"/>
+        <path d="M-132 0 0 -66 132 0 0 66Z" fill="url(#lid)" stroke="#64bcaa" stroke-width="1.5"/>
+        <g transform="matrix(1 .5 0 1 -117 21)" fill="#64ffbd">
+          <rect x="-5" y="-7" width="36" height="14" rx="4" fill="#09191a"/>
+          <circle r="3"/><circle cx="10" r="3" class="led" style="animation-delay:-0.9s"/><circle cx="20" r="3" fill="#246254"/>
+          <path d="M47 -6v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12" stroke="#07191a" stroke-width="3"/>
+        </g>
+        <g transform="matrix(1 -.5 0 1 16 72)">
+          <rect width="96" height="6" rx="3" fill="#204541"/>
+          <rect class="led" width="48" height="6" rx="3" fill="#42e3a8" style="animation-delay:-1.2s"/>
+        </g>
+      </g>
+      <path d="M-97 162 0 113.5 97 162 0 210.5Z" fill="#0c2528" stroke="#48e7ac" stroke-width="2"/>
+      <path d="M-83 162 0 120.5 83 162 0 203.5Z" fill="#12f8a9" opacity=".7" filter="url(#blur)"/>
+      <path d="M-70 162 0 127 70 162 0 197Z" fill="#1f896c" stroke="#acffda" stroke-width="2"/>
+      <!-- Floating terminal -->
+      <g class="cube" stroke="#96ffdc" stroke-width="2">
+        <path d="M-65 77 0 44.5 65 77 0 109.5Z" fill="url(#cap)"/>
+        <path d="M-65 77 0 109.5V180l-65 -32.5Z" fill="url(#glass)"/>
+        <path d="M0 109.5 65 77v70.5L0 180Z" fill="url(#shade)"/>
+        <path d="M-64 78 0 110 64 78M0 110v69" stroke="#e3fff6" fill="none" stroke-width="3"/>
+        <path d="M-49 103l13 20 -13 8m20 11 15 7.5" fill="none" stroke="#003d31" stroke-width="6" stroke-linecap="round"/>
+        <path d="M13 155v-9m10 4v-18m10 13v-30m10 25v-22m10 17V98" stroke-width="5" stroke-linecap="round"/>
+      </g>
+    </g>
+    <!-- Identity and delivery pipeline -->
+    <g transform="translate(62 0)">
+      <circle cx="10" cy="85" r="10" class="led" fill="#41f7b6" filter="url(#blur)"/>
+      <circle cx="10" cy="85" r="6.5" fill="#66ffbf"/>
+      <text class="mono" x="34" y="93" fill="#6ff1c0" font-weight="bold" font-size="26" letter-spacing="3">DEVOPS ENGINEER</text>
+      <text x="-3" y="183" fill="#f1fff9" font-size="76" font-weight="700" letter-spacing="-1.6">Rick Lorin Moreno</text>
+      <g transform="translate(48 263)">
+        <circle class="stage" r="31" fill="#0e2927" stroke="#297667" stroke-width="2" style="animation-delay:-8.7s"/>
+        <path d="M-9 -12v18m18 -13v2Q9 4 -3 4h-6M-9 6a4 4 0 1 0 .01 0M9 -14a4 4 0 1 0 .01 0" stroke="#8cf9ce" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text class="mono" y="67" fill="#c0d7d3" font-size="24" text-anchor="middle">Commit</text>
+        <path d="M39 0h86" stroke="#24564d" stroke-width="2.5"/>
+        <path class="signal" d="M39 0h86" pathLength="90" style="animation-duration:8s;animation-delay:-8s"/>
+      </g>
+      <g transform="translate(212 263)">
+        <circle class="stage" r="31" fill="#0e2927" stroke="#297667" stroke-width="2" style="animation-delay:-6.699999999999999s"/>
+        <path d="M-14 -8 0 -16 14 -8V8L0 16 -14 8ZM-14 -8 0 0 14 -8M0 0v16" stroke="#8cf9ce" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text class="mono" y="67" fill="#c0d7d3" font-size="24" text-anchor="middle">Build</text>
+        <path d="M39 0h86" stroke="#24564d" stroke-width="2.5"/>
+        <path class="signal" d="M39 0h86" pathLength="90" style="animation-duration:8s;animation-delay:-6s"/>
+      </g>
+      <g transform="translate(376 263)">
+        <circle class="stage" r="31" fill="#0e2927" stroke="#297667" stroke-width="2" style="animation-delay:-4.699999999999999s"/>
+        <path d="M-8 10h-2a7 7 0 0 1 0 -14 10 10 0 0 1 20 -1 7.5 7.5 0 0 1 0 15H8M0 15V0m-5 5 5 -5 5 5" stroke="#8cf9ce" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text class="mono" y="67" fill="#c0d7d3" font-size="24" text-anchor="middle">Deploy</text>
+        <path d="M39 0h86" stroke="#24564d" stroke-width="2.5"/>
+        <path class="signal" d="M39 0h86" pathLength="90" style="animation-duration:8s;animation-delay:-4s"/>
+      </g>
+      <g transform="translate(540 263)">
+        <circle class="stage" r="31" fill="#0e2927" stroke="#297667" stroke-width="2" style="animation-delay:-2.6999999999999993s"/>
+        <path d="M-16 1h7l5 -14 8 26 5 -12h7" stroke="#8cf9ce" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text class="mono" y="67" fill="#c0d7d3" font-size="24" text-anchor="middle">Observe</text>
+      </g>
+    </g>
+  </g>
+</svg>
