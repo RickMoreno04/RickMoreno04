@@ -26,8 +26,8 @@ I’m Rick, a **DevOps engineer** working with AWS and Azure. I build deployment
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RickMoreno04&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" alt="GitHub profile statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RickMoreno04&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most used programming languages on GitHub">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RickMoreno04&theme=github_dark" height="165" alt="GitHub profile statistics">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RickMoreno04&theme=github_dark" height="165" alt="Most used programming languages on GitHub">
 </p>
 
 ## Contribution activity
