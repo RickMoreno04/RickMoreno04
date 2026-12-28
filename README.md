@@ -22,13 +22,15 @@ I’m Rick, a **DevOps engineer** working with AWS and Azure. I build deployment
 ## DevOps toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,linux,bash,python,git,nginx,grafana,prometheus" alt="AWS, Azure, Docker, Kubernetes, GitHub Actions, Linux, Bash, Python, Git, Nginx, Grafana and Prometheus">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,linux,bash,python,git,nginx,grafana,prometheus" alt="AWS, Azure, Docker, GitHub Actions, Linux, Bash, Python, Git, Nginx, Grafana and Prometheus">
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RickMoreno04&theme=github_dark" height="165" alt="GitHub profile statistics">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RickMoreno04&theme=github_dark" height="165" alt="Most used programming languages on GitHub">
-</p>
+<table>
+  <tr>
+    <td width="67%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RickMoreno04&theme=github_dark" width="100%" alt="GitHub profile statistics"></td>
+    <td width="33%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RickMoreno04&theme=github_dark" width="100%" alt="Most used programming languages across repositories"></td>
+  </tr>
+</table>
 
 ## Contribution activity
 
